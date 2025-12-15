@@ -1,0 +1,151 @@
+{
+  "brand_identity": {
+    "name": "RappiClone (E1 Edition)",
+    "tone": "Efficient, Appetizing, High-Contrast, Trustworthy",
+    "archetype": "Organic & Earthy (Customer) + Swiss High-Contrast (Driver)",
+    "design_principles": [
+      "Fusion over Imitation: Mix food warmth with logistics precision",
+      "Content is King: Food photos must be immersive; Data must be instant",
+      "Zoom In: Macro shots for food; Big text for drivers",
+      "Negative Space: 3x standard padding for luxury feel"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "800"],
+      "usage": "All section titles, hero text, product names",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "family": "DM Sans, sans-serif",
+      "weights": ["400", "500", "700"],
+      "usage": "Descriptions, prices, UI elements",
+      "letter_spacing": "tracking-normal"
+    },
+    "driver_ui": {
+      "family": "Chivo, sans-serif",
+      "weights": ["700", "900"],
+      "usage": "Navigation instructions, earnings, critical alerts (Maximum legibility)"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Electric Tangerine",
+        "hex": "#FF5722",
+        "tailwind": "bg-[#FF5722] text-white"
+      },
+      "secondary": {
+        "name": "Deep Charcoal",
+        "hex": "#1E1E24",
+        "tailwind": "bg-[#1E1E24] text-white"
+      },
+      "accent": {
+        "name": "Success Green",
+        "hex": "#00C853",
+        "tailwind": "bg-[#00C853] text-white"
+      },
+      "background": {
+        "light": "#FFFFFF",
+        "dark": "#0F0F10",
+        "off_white": "#F8F9FA"
+      }
+    },
+    "theme_strategy": {
+      "customer": "Light Mode default. High brightness to make food colors pop.",
+      "driver": "Dark Mode default. Reduces eye strain and battery consumption during shifts."
+    }
+  },
+  "layout_grids": {
+    "customer_dashboard": {
+      "style": "Bento Grid (Mode A)",
+      "columns": "grid-cols-1 md:grid-cols-12",
+      "gap": "gap-6",
+      "rules": "Hero banner spans full width. Categories use 2x2 or 4x1 spans. Food items are vertical cards."
+    },
+    "driver_dashboard": {
+      "style": "Control Room (Mode B)",
+      "columns": "grid-cols-1 md:grid-cols-4",
+      "gap": "gap-4",
+      "rules": "Map takes 70% of screen. Action buttons are bottom-anchored and full-width."
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Pill-shaped or Soft Rectangle (rounded-xl)",
+      "height": "h-12 or h-14 (Touch friendly)",
+      "animation": "active:scale-95 transition-transform duration-100"
+    },
+    "cards": {
+      "style": "Flat with subtle border (border-black/5) + heavy shadow on hover",
+      "radius": "rounded-2xl",
+      "padding": "p-4"
+    },
+    "navigation": {
+      "mobile": "Floating Island Bottom Bar (glassmorphism)",
+      "desktop": "Minimal sticky header with mega-menu"
+    },
+    "inputs": {
+      "style": "Shadcn Input with h-12 and bg-gray-50 border-transparent focus:border-primary"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/80 border border-white/20",
+    "shadows": "shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+    "gradients": "Subtle mesh gradients for hero backgrounds only. No button gradients."
+  },
+  "image_urls": {
+    "hero_food": {
+      "url": "https://images.pexels.com/photos/1556698/pexels-photo-1556698.jpeg",
+      "alt": "Gourmet Burger Hero",
+      "category": "marketing"
+    },
+    "sushi_category": {
+      "url": "https://images.pexels.com/photos/5900883/pexels-photo-5900883.jpeg",
+      "alt": "Premium Sushi Platter",
+      "category": "product"
+    },
+    "grocery_category": {
+      "url": "https://images.pexels.com/photos/6613044/pexels-photo-6613044.jpeg",
+      "alt": "Fresh Vegetables in Bag",
+      "category": "product"
+    },
+    "driver_onboarding": {
+      "url": "https://images.pexels.com/photos/7363190/pexels-photo-7363190.jpeg",
+      "alt": "Delivery Driver on Scooter",
+      "category": "driver"
+    },
+    "map_placeholder": {
+      "url": "https://images.unsplash.com/photo-1598769398698-bab7f1b4cadd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxkZWxpdmVyeSUyMGRyaXZlciUyMHNjb290ZXIlMjBoZWxtZXQlMjBjaXR5fGVufDB8fHx8MTc2NTgzNzIzNXww&ixlib=rb-4.1.0&q=85",
+      "alt": "City Navigation Context",
+      "category": "ui"
+    }
+  },
+  "motion": {
+    "page_transition": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }}",
+    "hover_lift": "hover:-translate-y-1 transition-transform duration-300",
+    "micro_interactions": "Heart icon bursts on click. Add to cart button transforms to loading spinner."
+  },
+  "accessibility": {
+    "contrast": "Ensure 4.5:1 for all text. Use black text on orange buttons if white fails contrast.",
+    "touch_targets": "Minimum 44px for all interactive elements.",
+    "screen_readers": "All images must have descriptive alt text. Prices must be read as currency."
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add Manrope and DM Sans from Google Fonts to index.css immediately.",
+    "2. SETUP THEME: Update tailwind.config.js with the 'Electric Tangerine' palette.",
+    "3. CREATE LAYOUTS: Build separate layouts for 'CustomerLayout' (Light) and 'DriverLayout' (Dark).",
+    "4. USE SHADCN: Initialize Shadcn components but override the default radius to 0.75rem (rounded-xl).",
+    "5. MOCK DATA: Create a robust mock data file for restaurants and products to populate the Bento grids.",
+    "6. MAPS: Use the provided map placeholder image for the tracking view if the Google Maps API is not active.",
+    "7. DRIVER MODE: Ensure the driver dashboard uses high-contrast, large text for outdoor visibility."
+  ],
+  "universal_guidelines": [
+    "Avoid generic 'AI slop' designs. Be bold with spacing.",
+    "Do not use gradients for buttons; use solid, vibrant colors.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "Use 'sonner' for all toast notifications.",
+    "Never use 'Inter' font for headings."
+  ]
+}
