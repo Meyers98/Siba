@@ -18,6 +18,18 @@ module.exports = {
                         sm: 'calc(var(--radius) - 4px)'
                 },
                 colors: {
+                        tangerine: {
+                                DEFAULT: '#FF5722',
+                                foreground: '#FFFFFF'
+                        },
+                        charcoal: {
+                                DEFAULT: '#1E1E24',
+                                foreground: '#FFFFFF'
+                        },
+                        success: {
+                                DEFAULT: '#00C853',
+                                foreground: '#FFFFFF'
+                        },
                         background: 'hsl(var(--background))',
                         foreground: 'hsl(var(--foreground))',
                         card: {
